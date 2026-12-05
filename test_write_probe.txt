@@ -1,0 +1,3 @@
+# Test: verify file writes to the data-long-history branch still work.
+name: test-write-ok
+content_probe: data-long-history branch writable at non-workflow path
